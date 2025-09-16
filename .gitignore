@@ -1,0 +1,5 @@
+lambdascan.egg-info
+venv
+lambdascan/__pycache__
+notebooks/.ipynb_checkpoints
+notebooks/*.png
