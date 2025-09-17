@@ -8,6 +8,7 @@ name = "lambdascan"
 version = "0.0.1"
 authors = [
   { name="Wu Shujie", email="shujiewu77@gmail.com" },
+  { name="Janosch Brandhorst", email="j.brandhorst@fu-berlin.de" },
 ]
 description = "Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem"
 readme = "README.md"
