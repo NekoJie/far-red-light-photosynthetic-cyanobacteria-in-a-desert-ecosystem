@@ -1,33 +1,54 @@
 # Contribution of far-red-light photosynthesis to the ecology of a sabkha ecosystem
 
-This repository is part of the supplement for [paper](https://wikipedia.org) and provides the necessary code to reproduce its figures. The data used for the figures in the publication can be downloaded [here](https://figshare.com/s/89113994175005fa0eaa)
-).
+This repository contains the code and notebooks to reproduce figures and analyses for the accompanying paper (link TBD).  
+Raw data for the published figures can be downloaded from **Figshare**: https://figshare.com/s/89113994175005fa0eaa
 
 ## Features
 
-- Load `.lif` files via `readlif` and build a hypercube `(H, W, L)`.
-- Compute wavelength vector and summed intensity maps.
+- Load Leica `.lif` lambda-scan files via `readlif` and assemble a hyperspectral cube `(H, W, L)`.
+- Build wavelength vectors; visualize summed fluorescence maps.
 - Threshold low-signal pixels.
-- Far-red deviation: `sum(712–750) / sum(600–768)` → classify pixels.
-- RGB overlay (R: others, G: non-FaRLiP, B: FaRLiP) scaled by saturation.
-- ROI panel plots (image + raw normalized spectrum).
-- Group summaries with Savitzky–Golay smoothed spectra.
+- Compute **far-red deviation** `sum(712–750) / sum(600–768)` and classify pixels (FaRLiP / non-FaRLiP / others).
+- Generate RGB overlays (R: others, G: non-FaRLiP, B: FaRLiP) scaled by saturation.
+- Plot per-ROI panels (image + **raw** normalized spectrum).
+- Plot group summaries with **Savitzky–Golay–smoothed** spectra.
   
 ## Installation
 
-- Create virtual environment (venv, conda, etc.)
-- Activate virtual environment
-- Install `lambdascan`-package
-- Make environment available for jupyeter notebooks (`python -m ipykernel install --user --name lambdascan`)
+> Works on macOS/Linux/Windows. Python **3.10+** recommended (3.11/3.12 also fine).
+
+```bash
+### 1) Clone the repo
+git clone https://github.com/NekoJie/Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem.git
+cd Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem
+
+### 2) Create & activate a virtual environment
+python3 -m venv .venv
+source .venv/bin/activate           # Windows: .venv\Scripts\activate
+
+### 3) Upgrade build tools
+python -m pip install --upgrade pip setuptools wheel
+
+### 4) Install the package in editable mode (installs dependencies)
+pip install -e .
+
+### 5) (Optional) Jupyter & kernel registration
+python -m pip install jupyterlab ipykernel
+python -m ipykernel install --user --name lambdascan-venv --display-name "Python (lambdascan .venv)"
 
 ## Usage
 
-- Download data and place in `./Data`
-- Start jupyter notebook
-- Make sure the correct kernel is selected
-- Execute cells
+- Download data and place in `./Data`(eg:data/WS17-envir.lif)
+- Launch Jupyter from the activated venv
+python -m jupyter lab
+
+###In JupyterLab:
+- Select the kernel “Python (lambdascan .venv)”.
+- Open the notebooks in notebooks/.
+- Update the path to your .lif file if needed (e.g., data/WS17-envir.lif).
+- Run all cells to reproduce figures and overlays.
 
 ## Contact
 
-If you have any questions regarding this repository please contact [Shujie](shujiewu77@gmail.com).
+If you have any questions regarding this repository please contact [Shujie Wu](shujiewu77@gmail.com).
 
