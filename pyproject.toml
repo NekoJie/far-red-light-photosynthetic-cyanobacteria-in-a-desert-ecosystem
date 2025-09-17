@@ -1,32 +1,53 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
-
 
 [project]
 name = "lambdascan"
 version = "0.0.1"
-authors = [
-  { name="Wu Shujie", email="shujiewu77@gmail.com" },
-  { name="Janosch Brandhorst", email="j.brandhorst@fu-berlin.de" },
-]
 description = "Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem"
 readme = "README.md"
 requires-python = ">=3.10"
+license = { text = "MIT" }  # If you add a LICENSE file, switch to: { file = "LICENSE" }
+authors = [
+  { name = "Wu Shujie",         email = "shujiewu77@gmail.com" },
+  { name = "Janosch Brandhorst", email = "j.brandhorst@fu-berlin.de" }
+]
+keywords = ["Leica", "LIF", "lambda-scan", "hyperspectral", "cyanobacteria", "FaRLiP"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "numpy ~= 2.3",
-    "scipy ~=1.16",
-    "matplotlib ~= 3.10.0",
-    "readlif ~= 0.6.6",
-    "pillow ~= 11.3.0",
-    "ipykernel ~= 6.30"
+    "numpy>=2.2,<2.3; python_version < '3.11'",
+    "numpy>=2.3,<2.4; python_version >= '3.11'",
+
+    "scipy>=1.15,<1.16; python_version < '3.11'",
+    "scipy>=1.16,<1.17; python_version >= '3.11'",
+    
+    "matplotlib>=3.7",
+    "Pillow>=10.0",
+    "readlif>=0.6.6,<0.7",
 ]
 
+[project.optional-dependencies]
+# Handy extras for local development / notebooks / tests.
+dev = [
+  "ipykernel>=6.30",
+  "jupyterlab>=4.0",
+  "black>=24.0",
+  "isort>=5.13",
+  "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/NekoJie/Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem"
+Repository = "https://github.com/NekoJie/Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem"
+Issues = "https://github.com/NekoJie/Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem/issues"
+
+[tool.setuptools]
+include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["."]  # list of folders that contain the packages (["."] by default)
