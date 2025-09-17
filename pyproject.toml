@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 name = "lambdascan"
 version = "0.0.1"
 authors = [
-  { name="Wu Shujie", email="shujie.wu@fu-berlin.de" },
+  { name="Wu Shujie", email="shujiewu77@gmail.com" },
 ]
 description = "Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem"
 readme = "README.md"
