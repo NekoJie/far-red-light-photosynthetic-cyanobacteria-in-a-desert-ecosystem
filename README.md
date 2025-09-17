@@ -1,7 +1,7 @@
 # Contribution of far-red-light photosynthesis to the ecology of a sabkha ecosystem
 
-This repository contains the code and notebooks to reproduce figures and analyses for the accompanying paper (link TBD).  
-Raw data for the published figures can be downloaded from **Figshare**: https://figshare.com/s/89113994175005fa0eaa
+This repository contains the code and notebooks to reproduce figures and analyses for the accompanying [paper](link TBD).  
+Raw data for the published figures can be downloaded from [Figshare](https://figshare.com/s/89113994175005fa0eaa)
 
 ## Features
 
@@ -40,7 +40,9 @@ python -m ipykernel install --user --name lambdascan-venv --display-name "Python
 
 - Download data and place in `./Data`(eg:data/WS17-envir.lif)
 - Launch Jupyter from the activated venv
+```bash
 python -m jupyter lab
+```
 
 ###In JupyterLab:
 - Select the kernel “Python (lambdascan .venv)”.
