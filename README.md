@@ -38,7 +38,7 @@ python -m ipykernel install --user --name lambdascan-venv --display-name "Python
 ```
 ## Usage
 
-- Download data and place in `./Data`(eg:data/WS17-envir.lif)
+- Download data and place in `./data`(eg:data/WS17-envir.lif)
 - Launch Jupyter from the activated venv
 ```bash
 python -m jupyter lab
