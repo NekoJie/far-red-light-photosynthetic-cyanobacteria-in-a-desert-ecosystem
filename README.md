@@ -35,7 +35,7 @@ pip install -e .
 ### 5) (Optional) Jupyter & kernel registration
 python -m pip install jupyterlab ipykernel
 python -m ipykernel install --user --name lambdascan-venv --display-name "Python (lambdascan .venv)"
-
+```
 ## Usage
 
 - Download data and place in `./Data`(eg:data/WS17-envir.lif)
