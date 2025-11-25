@@ -19,8 +19,8 @@ Raw data for the published figures can be downloaded from [Figshare](https://fig
 
 ```bash
 ### 1) Clone the repo
-git clone https://github.com/NekoJie/Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem.git
-cd Contribution-of-far-red-light-photosynthesis-to-the-ecology-of-a-sabkha-ecosystem
+git clone https://github.com/NekoJie/far-red-light-photosynthetic-cyanobacteria-in-a-desert-ecosystem.git
+cd far-red-light-photosynthetic-cyanobacteria-in-a-desert-ecosystem
 
 ### 2) Create & activate a virtual environment
 python3 -m venv .venv
