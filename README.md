@@ -10,7 +10,7 @@ Raw data for the published figures can be downloaded from [Figshare](https://fig
 - Threshold low-signal pixels.
 - Compute **far-red deviation** `sum(712–750) / sum(600–768)` and classify pixels (FaRLiP / non-FaRLiP / others).
 - Generate RGB overlays (R: others, G: non-FaRLiP, B: FaRLiP) scaled by saturation.
-- Plot per-ROI panels (image + **raw** normalized spectrum).
+- Plot per-ROI panels (image + **raw** normalized spectrum). *ROIs are selected manually.*
 - Plot group summaries with **Savitzky–Golay–smoothed** spectra.
   
 ## Installation
