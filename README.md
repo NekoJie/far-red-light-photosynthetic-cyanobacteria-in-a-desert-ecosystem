@@ -1,6 +1,6 @@
 # Far-Red-Light Photosynthetic Cyanobacteria in a Desert Ecosystem: Visualization and Analysis
 
-This repository contains the code and notebooks to reproduce figures and analyses for the accompanying [paper](link TBD).  
+This repository contains the code and notebooks to reproduce figures and analyses for the accompanying [paper](https://doi.org/10.1093/ismeco/ycag370).  
 Raw data for the published figures can be downloaded from [Figshare](https://figshare.com/s/89113994175005fa0eaa)
 
 ## Features
